@@ -1,151 +1,128 @@
 export const resume = {
   name: "Monu Kumar",
   initials: "MK",
+  role: "B.Sc. IT Graduate | Python & Web Developer",
+  availability: "Open to internships & entry-level roles",
   location: "Patna, Bihar, India",
+  shortLocation: "Patna, India",
   phone: "+91 7780067596",
+  phoneHref: "+917780067596",
   email: "monuvip2k18@gmail.com",
   linkedin: "https://linkedin.com/in/monu-kumar/",
   linkedinLabel: "linkedin.com/in/monu-kumar",
   resumeUrl: "/resume.pdf",
-  title: "B.Sc. IT Graduate | Python Developer | Aspiring Software Engineer",
-  badge: "AVAILABLE FOR INTERNSHIPS & ENTRY-LEVEL OPPORTUNITIES",
-  heroDescription:
-    "I am an IT graduate passionate about programming, web development, and emerging technologies. I enjoy building practical applications, exploring new technologies, and continuously improving my development skills.",
-  about: {
-    heading: "BEYOND THE CODE.",
-    intro: [
-      "I'm Monu Kumar, a B.Sc. Information Technology graduate from A.N. College, Patna. With a foundation in Python programming, web development, and database fundamentals, I enjoy turning ideas into practical, working applications.",
-      "My learning journey spans from building desktop and web projects to exploring Generative AI on Google Cloud and understanding cybersecurity fundamentals like IAM and access management. I'm driven by curiosity and a commitment to growing into a competent software engineer.",
-    ],
-    highlights: [
-      "B.Sc. IT Graduate",
-      "Python Programming",
-      "Web Development",
-      "Database Fundamentals",
-      "Generative AI Exposure",
-      "Cybersecurity Fundamentals",
-    ],
-    philosophy: "Learn continuously. Build consistently. Improve relentlessly.",
-  },
+  tagline:
+    "I build practical web and software projects while growing into a thoughtful, well-rounded IT professional.",
+
+  about: [
+    "I'm a B.Sc. Information Technology graduate from A.N. College, Patna (2022–2025). I enjoy turning ideas into practical software — from Python utilities to database-backed web apps — and learning by building.",
+    "My interests span web development, cloud, and AI. I'm looking for an internship or entry-level role where I can contribute to a real team, sharpen my skills, and grow into a dependable IT professional.",
+  ],
+
+  nav: [
+    { label: "About", href: "#about" },
+    { label: "Skills", href: "#skills" },
+    { label: "Projects", href: "#projects" },
+    { label: "Certifications", href: "#certifications" },
+    { label: "Contact", href: "#contact" },
+  ],
+
   skills: [
     {
       category: "Programming",
+      icon: "code",
       items: ["Python", "Java", "C++"],
     },
     {
       category: "Web Development",
+      icon: "web",
       items: ["HTML", "CSS", "JavaScript"],
     },
     {
-      category: "Database",
-      items: ["MySQL"],
-    },
-    {
       category: "Cloud & AI",
-      items: ["Generative AI", "Vertex AI Studio", "Large Language Models", "Responsible AI"],
+      icon: "ai",
+      items: ["Generative AI", "Vertex AI", "LLMs", "Responsible AI"],
     },
     {
       category: "Cybersecurity",
-      items: ["IAM Fundamentals", "Access Management"],
+      icon: "security",
+      items: ["IAM fundamentals"],
     },
     {
       category: "Tools",
-      items: ["Git", "Microsoft Word", "Excel", "PowerPoint"],
+      icon: "tools",
+      items: ["Git", "MS Office"],
     },
   ],
+
   projects: [
     {
       number: "01",
       title: "Travel Automation System",
+      type: "Academic project",
+      period: "2024",
+      icon: "travel",
       technologies: ["C++", "MySQL", "HTML", "CSS"],
-      description:
-        "An automation system for managing travel bookings, customer records, and payments.",
       points: [
-        "Travel booking management with customer records and payments",
-        "User registration, ticket booking, and cancellation modules",
-        "Invoice generation with structured database storage",
+        "Booking and cancellation flows for managing customer travel records.",
+        "Invoice generation backed by a structured MySQL database.",
+        "Modular C++ logic paired with a simple HTML and CSS interface.",
       ],
-      accent: "#10B981",
     },
     {
       number: "02",
-      title: "To-Do List Application",
-      technologies: ["Python"],
-      description:
-        "A task management application created as a self-learning project to practice Python programming and build practical utility.",
+      title: "Mini Projects",
+      type: "Self-learning builds",
+      period: "2022 — 2024",
+      icon: "mini",
+      technologies: ["Python", "HTML", "CSS", "JavaScript", "MySQL"],
       points: [
-        "Task creation and management workflow",
-        "Built as a self-learning project to strengthen Python skills",
-        "Focused on clean, practical command-line interaction",
+        "A to-do list app built in Python for everyday task management.",
+        "A responsive calculator using HTML, CSS, and JavaScript.",
+        "Explored Python–MySQL connectivity for persistent data storage.",
       ],
-      accent: "#34D399",
-    },
-    {
-      number: "03",
-      title: "Calculator",
-      technologies: ["HTML", "CSS", "JavaScript"],
-      description:
-        "A basic calculator application built to practice frontend development and interactive UI behavior.",
-      points: [
-        "Core arithmetic operations with a clear interface",
-        "Responsive layout and button interactions",
-        "Built to practice HTML, CSS, and JavaScript fundamentals",
-      ],
-      accent: "#6EE7B7",
     },
   ],
+
   education: [
     {
-      degree: "Bachelor of Science in Information Technology",
-      institution: "A.N. College, Patna",
-      period: "2022 – 2025",
-      score: "73.6%",
-      note: "Percentage",
-    },
-    {
-      degree: "Intermediate (Science) – BSEB",
-      institution: "College of Commerce, Patna",
-      period: "2020 – 2022",
-      score: "78.8%",
-      note: "Percentage",
-    },
-    {
-      degree: "Matriculation – CBSE",
+      degree: "Matriculation",
+      board: "CBSE",
       institution: "Camford Public School, Patna",
-      period: "2018 – 2020",
+      period: "2018 — 2020",
       score: "85.8%",
-      note: "Percentage",
+    },
+    {
+      degree: "Intermediate (Science)",
+      board: "BSEB",
+      institution: "College of Commerce, Patna",
+      period: "2020 — 2022",
+      score: "78.8%",
+    },
+    {
+      degree: "B.Sc. Information Technology",
+      board: "",
+      institution: "A.N. College, Patna",
+      period: "2022 — 2025",
+      score: "73.6%",
     },
   ],
+
   certifications: [
     {
       title: "Introduction to Java",
-      issuer: "Coursera (LearnQuest)",
+      issuer: "Coursera · LearnQuest",
       icon: "code",
     },
     {
-      title: "Generative AI, Vertex AI Studio, Image Generation, Large Language Models & Responsible AI",
-      issuer: "Coursera (Google Cloud)",
-      icon: "sparkles",
+      title: "Generative AI, Vertex AI Studio, LLMs & Responsible AI",
+      issuer: "Coursera · Google Cloud",
+      icon: "ai",
     },
     {
       title: "Cybersecurity Analyst Job Simulation",
       issuer: "Forage",
-      icon: "shield",
+      icon: "security",
     },
-  ],
-  strengths: [
-    "Quick learner with adaptability to new technologies",
-    "Strong interest in coding, cloud computing, and cybersecurity",
-    "Good teamwork, communication, and problem-solving skills",
-  ],
-  nav: [
-    { label: "HOME", href: "#home" },
-    { label: "ABOUT", href: "#about" },
-    { label: "SKILLS", href: "#skills" },
-    { label: "PROJECTS", href: "#projects" },
-    { label: "EDUCATION", href: "#education" },
-    { label: "CERTIFICATIONS", href: "#certifications" },
-    { label: "CONTACT", href: "#contact" },
   ],
 };
