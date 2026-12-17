@@ -23,6 +23,7 @@ export const resume = {
     { label: "About", href: "#about" },
     { label: "Skills", href: "#skills" },
     { label: "Projects", href: "#projects" },
+    { label: "Process", href: "#process" },
     { label: "Certifications", href: "#certifications" },
     { label: "Contact", href: "#contact" },
   ],
