@@ -1,3 +1,5 @@
+import resumePdf from "../assets/resume.pdf";
+
 export const resume = {
   name: "Monu Kumar",
   initials: "MK",
@@ -10,7 +12,7 @@ export const resume = {
   email: "monuvip2k18@gmail.com",
   linkedin: "https://linkedin.com/in/monu-kumar/",
   linkedinLabel: "linkedin.com/in/monu-kumar",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: resumePdf,
   tagline:
     "I build practical web and software projects while growing into a thoughtful, well-rounded IT professional.",
 
